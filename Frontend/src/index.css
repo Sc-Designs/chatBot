@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@font-face {
+  font-family: "Chillax";
+  src: url(assets/Chillax-Variable.ttf);
+}
+@font-face {
+  font-family: "Satoshi";
+  src: url(assets/66aa728085dec3390cb7f058_Satoshi-Variable.ttf);
+}
+
+@theme{
+  --font-Chillax: "Chillax";
+  --font-Satoshi: "Satoshi";
+}
+textarea::-webkit-scrollbar{
+  width: 5px;
+}
+textarea::-webkit-scrollbar-thumb{
+  background-color: #414141;
+  border-radius: 10px;
+}
+::selection{
+  background: #fff;
+  color: #000;
+}
+
+.conversation::-webkit-scrollbar{
+  width: 5px;
+}
+.conversation::-webkit-scrollbar-thumb{
+  background: #414141;
+  border-radius: 10px;
+}
